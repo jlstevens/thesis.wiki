@@ -32,3 +32,16 @@ modified   external/param
 @@ -1 +1 @@
 -Subproject commit a35c2a3ac237171be22302068cd4ed88319ef716
 ```
+
+```diff
+--- a/.gitignore
++++ b/.gitignore
+@@ -31,4 +31,6 @@ doc/Reference_Manual/*.rst
+ /doc/test_data
+ /*.ipynb
+ topo/optimized/optimized.c
+-notebooks/
+\ No newline at end of file
++notebooks/
++models/TCAL/
+```
