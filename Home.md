@@ -1,7 +1,7 @@
 
 ```bash
 pip install gmpy
-conda install scipy cython numpy matplotlib pillow jupyter notebook
+conda install scipy cython numpy pandas matplotlib bokeh pillow jupyter notebook
 ```
 
 Topo commit: 15779b7616d3bee64acc2f8eeb21c63d71f8e2e5 [HEAD^]
