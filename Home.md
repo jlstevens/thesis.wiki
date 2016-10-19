@@ -1,4 +1,9 @@
 
+```bash
+pip install gmpy
+conda install scipy cython numpy matplotlib pillow jupyter notebook
+```
+
 Topo commit: 15779b7616d3bee64acc2f8eeb21c63d71f8e2e5 [HEAD^]
 
 HoloViews commit: 89364920a2d533b0c6c9eb350e71b9e23600ecd5
